@@ -1,0 +1,10 @@
+langchain
+langchain-mcp-adapters
+langgraph
+mcp
+langchain-openai
+python-dotenv
+fastapi
+uvicorn
+websockets
+python-multipart
